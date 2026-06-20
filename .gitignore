@@ -23,3 +23,14 @@ Thumbs.db
 
 # Large Dataset
 Data/IMDB Dataset-1.csv
+
+# Virtual environment (TensorFlow)
+tf_env/
+
+# Temporary Office Files
+~$*
+
+# R history
+.Rhistory
+
+
